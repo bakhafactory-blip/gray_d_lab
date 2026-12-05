@@ -6,6 +6,81 @@
     <description>패션 브랜드와 대행사 실무자를 위한 AI 영상 제작 가이드</description>
     <language>ko</language>
     <item>
+      <title>AI 모델로 쇼핑몰·룩북 촬영할 때, 얼굴이 매번 달라진다면? 브랜드 전속 AI 모델 만드는 법</title>
+      <link>https://graydlab.ai.kr/2026-12-05-brand-exclusive-ai-model.html</link>
+      <guid>https://graydlab.ai.kr/2026-12-05-brand-exclusive-ai-model.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <description>&lt;p class=&quot;tag&quot;&gt;글 &lt;a href=&quot;https://graydlab.ai.kr/kris-w.html&quot;&gt;Kris W (감우식)&lt;/a&gt; · &lt;time datetime=&quot;2026-12-05&quot;&gt;2026년 12월 5일&lt;/time&gt;&lt;/p&gt;
+        &lt;p class=&quot;lead&quot;&gt;AI 모델의 얼굴과 체형이 컷마다 달라지는 이유, 브랜드 전속 AI 모델 시트 구성과 운영 방법을 설명합니다. 실제 모델 촬영과의 비교, 초상권·AI 표기·사용 범위도 함께 확인하세요.&lt;/p&gt;
+
+
+&lt;figure class=&quot;cost-figure&quot;&gt;&lt;img src=&quot;https://graydlab.ai.kr/2026-12-05-brand-ai-model-image-1.png&quot; alt=&quot;같은 얼굴, 같은 체형으로 시즌 룩을 이어가는 것이 브랜드 AI 모델의 출발점입니다&quot; width=&quot;936&quot; height=&quot;529&quot; fetchpriority=&quot;high&quot; decoding=&quot;async&quot;&gt;&lt;figcaption&gt;같은 얼굴, 같은 체형으로 시즌 룩을 이어가는 것이 브랜드 AI 모델의 출발점입니다 · AI 활용 이미지&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;안녕하세요. AI 패션 비주얼·영상 제작사 GRaY D. Lab의 감우식입니다.&lt;/p&gt;
+&lt;p&gt;한국AI크리에이터협회 패션분과장으로 활동하며, 백화점과 여성복 브랜드의 AI 화보와 영상을 기획·제작하고 있습니다.&lt;/p&gt;
+&lt;p&gt;최근 상담에서 가장 자주 듣는 질문이 있습니다.&lt;/p&gt;
+&lt;blockquote&gt;&amp;quot;모델 섭외 대신 AI 모델을 써도 될까요? 그런데 컷마다 얼굴이 달라지지는 않나요?&amp;quot;&lt;/blockquote&gt;
+&lt;p&gt;결론부터 말씀드리면, AI 모델은 쇼핑몰·룩북·캠페인 모두에 충분히 쓸 수 있습니다.&lt;/p&gt;
+&lt;p&gt;다만 &amp;#39;그때그때 만든 AI 인물&amp;#39;과 &amp;#39;브랜드가 계속 쓰는 AI 모델&amp;#39;은 전혀 다른 결과물입니다.&lt;/p&gt;
+&lt;p&gt;오늘은 그 차이를 만드는 세 가지, 얼굴 일관성·초상권과 표기·전속 모델 운영을 정리해 드리겠습니다.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;1. AI 모델의 가장 큰 문제는 &amp;#39;얼굴이 흔들리는 것&amp;#39;입니다&lt;/h2&gt;
+&lt;p&gt;AI 이미지는 생성할 때마다 결과가 조금씩 달라집니다.&lt;/p&gt;
+&lt;p&gt;한 장만 쓰는 배너라면 문제가 없지만, 상세페이지 10컷이나 시즌 룩북 30컷이 되면 이야기가 달라집니다.&lt;/p&gt;
+&lt;p&gt;· 1번 컷과 7번 컷의 눈매·턱선이 다르다&lt;/p&gt;
+&lt;p&gt;· 같은 모델인데 머리 길이와 피부 톤이 바뀐다&lt;/p&gt;
+&lt;p&gt;· 키와 어깨 너비가 컷마다 달라 옷의 핏이 다르게 보인다&lt;/p&gt;
+&lt;p&gt;고객 입장에서는 &amp;quot;이 브랜드 모델이 누구지?&amp;quot;라는 인상이 남지 않고, 옷의 실제 핏도 신뢰하기 어려워집니다.&lt;/p&gt;
+&lt;p&gt;실제 모델 촬영에서 당연했던 &amp;#39;같은 사람&amp;#39;이라는 전제가 AI에서는 따로 설계해야 하는 부분입니다.&lt;/p&gt;
+&lt;figure class=&quot;cost-figure&quot;&gt;&lt;img src=&quot;https://graydlab.ai.kr/2026-12-05-brand-ai-model-image-2.png&quot; alt=&quot;기준 없이 만들면 컷마다 다른 사람이 되고, 모델 시트를 적용하면 각도가 바뀌어도 같은 얼굴이 유지됩니다&quot; width=&quot;936&quot; height=&quot;522&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;&lt;figcaption&gt;기준 없이 만들면 컷마다 다른 사람이 되고, 모델 시트를 적용하면 각도가 바뀌어도 같은 얼굴이 유지됩니다 · AI 활용 이미지&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;hr&gt;
+&lt;h2&gt;2. 해결 방법은 &amp;#39;모델 시트&amp;#39;를 먼저 만드는 것입니다&lt;/h2&gt;
+&lt;p&gt;GRaY D. Lab은 본 작업에 들어가기 전에 브랜드 전용 AI 모델의 기준 시트를 먼저 만듭니다.&lt;/p&gt;
+&lt;p&gt;실제 모델 에이전시의 프로필 북과 같은 개념이라고 보시면 됩니다.&lt;/p&gt;
+&lt;p&gt;모델 시트에 들어가는 항목은 다음과 같습니다.&lt;/p&gt;
+&lt;p&gt;· 정면·3/4·측면 전신 컷&lt;/p&gt;
+&lt;p&gt;· 정면·측면 얼굴 클로즈업&lt;/p&gt;
+&lt;p&gt;· 키, 헤어 컬러와 길이, 피부 톤 같은 고정값&lt;/p&gt;
+&lt;p&gt;이후 모든 화보와 영상 컷은 이 시트를 기준 이미지로 삼아 만듭니다.&lt;/p&gt;
+&lt;p&gt;옷과 장소, 포즈는 바뀌어도 얼굴과 체형은 고정되기 때문에, 상세페이지와 룩북, 캠페인 영상까지 같은 인물로 이어집니다.&lt;/p&gt;
+&lt;figure class=&quot;cost-figure&quot;&gt;&lt;img src=&quot;https://graydlab.ai.kr/2026-12-05-brand-ai-model-image-3.png&quot; alt=&quot;정면·3/4·측면과 얼굴 클로즈업, 고정값을 한 장에 정리한 브랜드 AI 모델 시트&quot; width=&quot;936&quot; height=&quot;522&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;&lt;figcaption&gt;정면·3/4·측면과 얼굴 클로즈업, 고정값을 한 장에 정리한 브랜드 AI 모델 시트 · AI 활용 이미지&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;hr&gt;
+&lt;h2&gt;3. 실제 모델과 AI 모델, 이런 경우에 잘 맞습니다&lt;/h2&gt;
+&lt;p&gt;어느 쪽이 더 좋다기보다 쓰임이 다릅니다.&lt;/p&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;구분&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;실제 모델 촬영이 잘 맞는 경우&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;AI 모델이 잘 맞는 경우&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;목적&lt;/th&gt;&lt;td&gt;셀럽·인플루언서 인지도가 필요한 캠페인&lt;/td&gt;&lt;td&gt;시즌마다 같은 얼굴로 이어가는 브랜드 비주얼&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;상품&lt;/th&gt;&lt;td&gt;소재 질감을 손으로 보여줘야 하는 상품&lt;/td&gt;&lt;td&gt;스타일 수가 많은 쇼핑몰·룩북&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;장소&lt;/th&gt;&lt;td&gt;실제 매장·현장 분위기가 핵심인 경우&lt;/td&gt;&lt;td&gt;해외 로케이션이나 계절과 다른 배경이 필요한 경우&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;일정&lt;/th&gt;&lt;td&gt;촬영일을 충분히 확보할 수 있는 경우&lt;/td&gt;&lt;td&gt;출고 일정에 맞춰 빠르게 컷을 늘려야 하는 경우&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;실무에서는 메인 캠페인은 실제 모델로, 상세페이지와 시즌 추가 컷은 AI 모델로 나누는 브랜드도 늘고 있습니다.&lt;/p&gt;
+&lt;p&gt;비용과 기간은 &lt;a href=&quot;https://graydlab.ai.kr/2026-11-22-ai-ad-video-vs-live-shooting.html&quot;&gt;AI 광고 영상과 실사 촬영 비교&lt;/a&gt;와 &lt;a href=&quot;https://graydlab.ai.kr/2026-11-12-ai-fashion-video-cost.html&quot;&gt;견적을 결정하는 세 가지 기준&lt;/a&gt;에서 자세히 다뤘습니다.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;4. 초상권과 AI 표기, 발주 전에 이것만 확인하세요&lt;/h2&gt;
+&lt;p&gt;AI 모델은 실존 인물이 아니지만, 그렇다고 아무 확인 없이 써도 되는 것은 아닙니다.&lt;/p&gt;
+&lt;h3&gt;첫째, 실존 인물과 닮지 않아야 합니다.&lt;/h3&gt;
+&lt;p&gt;특정 연예인이나 인플루언서를 연상시키는 얼굴은 초상권·퍼블리시티권 분쟁으로 이어질 수 있습니다. 모델 시트를 확정하기 전에 이 부분을 먼저 검토합니다.&lt;/p&gt;
+&lt;h3&gt;둘째, AI 생성 표기 방식을 미리 정해 두는 것이 안전합니다.&lt;/h3&gt;
+&lt;p&gt;2026년 1월 22일 시행된 AI 기본법은 생성형 AI의 투명성 확보 의무를 규정하고 있습니다. 과기정통부 가이드라인은 AI 제품·서비스를 직접 제공하는 사업자와 AI 도구를 업무·창작에 활용하는 이용자를 구분하며, 도구를 활용해 영상을 만드는 제작사는 후자에 해당하는 예시로 설명합니다. 법적 의무 적용 여부와 별개로, 집행할 광고·커머스 플랫폼의 AI 표기 정책을 확인하고 어디에 어떻게 표시할지 발주 단계에서 정해 두는 것이 좋습니다.&lt;/p&gt;&lt;p class=&quot;note&quot;&gt;공식 자료: &lt;a href=&quot;https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031810723&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;인공지능기본법 제31조&lt;/a&gt; · &lt;a href=&quot;https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&amp;amp;nttSeqNo=1215&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;과학기술정보통신부 투명성 가이드라인 안내&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;셋째, 사용 범위와 권리 귀속을 계약서에 적어 둡니다.&lt;/h3&gt;
+&lt;p&gt;자사몰, 오픈마켓, SNS 광고, 매장 사이니지처럼 어디까지 쓸지, 그리고 그 AI 모델을 다른 브랜드가 쓰지 못하도록 전속으로 관리할지를 함께 정합니다.&lt;/p&gt;
+&lt;p&gt;※ 이 글은 일반적인 실무 안내이며 법률 자문이 아닙니다. 구체적인 사안은 법률 전문가와 확인하시기 바랍니다.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;5. 브랜드 전속 AI 모델, 이렇게 진행됩니다&lt;/h2&gt;
+&lt;p&gt;1) 브랜드 분석: 타깃 고객, 가격대, 기존 비주얼 톤을 먼저 파악합니다&lt;/p&gt;
+&lt;p&gt;2) 캐스팅 시안: 브랜드에 맞는 AI 모델 후보를 여러 명 제안합니다&lt;/p&gt;
+&lt;p&gt;3) 모델 시트 확정: 선택된 모델의 정면·측면·클로즈업과 고정값을 정리합니다&lt;/p&gt;
+&lt;p&gt;4) 시즌 작업: 화보·상세페이지·영상을 같은 모델로 제작합니다&lt;/p&gt;
+&lt;p&gt;5) 다음 시즌 재사용: 같은 시트로 계속 이어가 브랜드 얼굴로 쌓아 갑니다&lt;/p&gt;
+&lt;p&gt;한 번 만들어 둔 전속 AI 모델은 시즌이 바뀌어도 다시 섭외할 필요가 없습니다.&lt;/p&gt;
+&lt;p&gt;쌓일수록 &amp;#39;이 브랜드 하면 떠오르는 얼굴&amp;#39;이 되는 것이 가장 큰 장점입니다.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;마무리&lt;/h2&gt;
+&lt;p&gt;AI 모델을 쓸지 말지보다 중요한 것은, 한 번 쓰기로 했다면 &amp;#39;계속 같은 사람&amp;#39;으로 보이게 만드는 설계입니다.&lt;/p&gt;
+&lt;p&gt;모델 시트, 초상권 검토, 사용 범위 정리. 이 세 가지만 갖추면 AI 모델은 브랜드의 꾸준한 자산이 됩니다.&lt;/p&gt;
+&lt;p&gt;브랜드에 맞는 AI 모델이 궁금하시다면, 지금 가진 상품 사진 몇 장으로도 상담을 시작하실 수 있습니다.&lt;/p&gt;
+&lt;p&gt;상담 진행 방식은 &lt;a href=&quot;https://graydlab.ai.kr/2026-12-05-ai-editorial-video-consultation-faq.html&quot;&gt;제작 의뢰 전 자주 묻는 네 가지 질문&lt;/a&gt;에 정리해 두었습니다.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://graydlab.ai.kr/?service=production-guide#contact&quot;&gt;브랜드 전속 AI 모델 제작 문의 →&lt;/a&gt; · &lt;a href=&quot;mailto:bakhafactory@gmail.com&quot;&gt;bakhafactory@gmail.com&lt;/a&gt;&lt;/p&gt;
+&lt;p class=&quot;note&quot;&gt;글 · &lt;a href=&quot;https://graydlab.ai.kr/kris-w.html&quot;&gt;Kris W (감우식)&lt;/a&gt;&lt;br&gt;GRaY D. Lab 대표 | 한국AI크리에이터협회 패션분과장&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI 화보·광고 영상 제작 의뢰 전, 브랜드 담당자가 가장 많이 묻는 4가지</title>
       <link>https://graydlab.ai.kr/2026-12-05-ai-editorial-video-consultation-faq.html</link>
       <guid>https://graydlab.ai.kr/2026-12-05-ai-editorial-video-consultation-faq.html</guid>

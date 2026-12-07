@@ -55,13 +55,15 @@
     const type = document.getElementById('type'); if (type) type.value = 'video';
   }
   const style = document.createElement('style');
-  style.textContent = '#grayd-consent{position:fixed;inset:auto 16px 16px;z-index:10000;max-width:620px;margin:0 auto;padding:20px;background:#fff;color:#262a30;border:1px solid #d8dce1;border-radius:12px;box-shadow:0 6px 30px #0002;font:14px/1.6 sans-serif;text-align:left}#grayd-consent[hidden]{display:none}#grayd-consent p{margin:0 0 12px}#grayd-consent .ga-actions{display:flex;gap:10px;flex-wrap:wrap}#grayd-consent button{padding:9px 16px;border:1px solid #555;border-radius:5px;background:white;color:#262a30;cursor:pointer;font:inherit}#grayd-consent button[data-choice="granted"]{background:#262a30;color:white}#grayd-analytics-settings{display:block;margin:18px auto;padding:8px 12px;border:0;background:transparent;color:inherit;text-decoration:underline;font:13px sans-serif;cursor:pointer}#grayd-consent a{color:#285eb7;text-decoration:underline}';
+  style.textContent = '#grayd-consent{position:fixed;inset:auto 16px 16px;z-index:10000;max-width:620px;margin:0 auto;padding:8px 16px;background:#fff;color:#262a30;border:1px solid #d8dce1;border-radius:12px;box-shadow:0 6px 30px #0002;font:14px/1.6 sans-serif;text-align:left}#grayd-consent[hidden]{display:none}#grayd-consent p{margin:0 0 5px}#grayd-consent .ga-actions{display:flex;gap:10px;flex-wrap:wrap}#grayd-consent button{padding:9px 16px;border:1px solid #555;border-radius:5px;background:white;color:#262a30;cursor:pointer;font:inherit}#grayd-consent button[data-choice="granted"]{background:#262a30;color:white}#grayd-analytics-settings{display:block;margin:18px auto;padding:8px 12px;border:0;background:transparent;color:inherit;text-decoration:underline;font:13px sans-serif;cursor:pointer}#grayd-consent a{color:#285eb7;text-decoration:underline}';
   document.head.append(style);
   const panel = document.createElement('section');
   panel.id = 'grayd-consent'; panel.setAttribute('aria-label','방문 통계 수집 설정');
   panel.innerHTML = '<p><strong>방문 통계 수집 안내</strong><br>사이트 개선을 위해 동의하신 경우 Google Analytics 쿠키로 방문 경로와 페이지 이용, 문의 버튼 클릭 및 전송 성공 여부를 측정합니다. 문의 양식에 입력한 이름·이메일·내용은 분석 데이터로 보내지 않습니다. 선택은 하단의 “방문 통계 설정”에서 변경할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google의 데이터 처리 안내</a></p><div class="ga-actions"><button type="button" data-choice="denied">동의하지 않음</button><button type="button" data-choice="granted">통계 수집 동의</button></div>';
   panel.hidden = consent === 'granted' || consent === 'denied';
-  document.body.append(panel);
+  const hero = document.getElementById('hero');
+  if (hero) hero.after(panel);
+  else document.body.append(panel);
   const settings = document.createElement('button');
   settings.type = 'button'; settings.id = 'grayd-analytics-settings'; settings.textContent = '방문 통계 설정';
   (document.querySelector('footer') || document.body).append(settings);

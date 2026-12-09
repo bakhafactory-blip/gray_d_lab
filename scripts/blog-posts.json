@@ -1,7 +1,25 @@
 {
   "guidePath": "2026-11-12-production-guides.html",
-  "guideModified": "2026-12-05",
+  "guideModified": "2026-12-09",
   "posts": [
+    {
+      "path": "2026-12-09-ai-product-ad-video-guide.html",
+      "title": "AI 광고 영상 제작 가이드 — 제품 광고에서 AI와 실사 촬영을 고르는 기준",
+      "description": "AI 제품 광고 영상에서 제품 재현 기준을 정하고 실사·AI를 장면별로 선택하는 방법을 안내합니다.",
+      "published": "2026-12-09",
+      "image": "https://graydlab.ai.kr/2026-10-12-namecard-front-3d-symbol.png",
+      "ogImage": "https://graydlab.ai.kr/2026-10-12-namecard-front-3d-symbol.png",
+      "relatedCount": 2
+    },
+    {
+      "path": "2026-12-09-ai-ad-brand-film-planning.html",
+      "title": "AI 광고 영상 제작 가이드 — 브랜드 필름의 메시지와 활용 매체 정하기",
+      "description": "브랜드 필름 기획에 필요한 메시지, 장면, 활용 매체와 납품 범위를 정리합니다.",
+      "published": "2026-12-09",
+      "image": "https://graydlab.ai.kr/2026-10-12-namecard-front-3d-symbol.png",
+      "ogImage": "https://graydlab.ai.kr/2026-10-12-namecard-front-3d-symbol.png",
+      "relatedCount": 2
+    },
     {
       "path": "2026-12-05-brand-exclusive-ai-model.html",
       "title": "AI 모델로 쇼핑몰·룩북 촬영할 때, 얼굴이 매번 달라진다면? 브랜드 전속 AI 모델 만드는 법",

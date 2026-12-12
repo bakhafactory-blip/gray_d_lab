@@ -1,0 +1,90 @@
+/* GRaY D. Lab — signature colour and viewfinder polish. Home page only. */
+body.home-page {
+  --brand-cyan: #0090EA;
+  --brand-lime: #DAFC4B;
+  --play-snap: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Leave the image and its case title alone; the control carries the motion. */
+#portfolio .work-block { cursor: pointer; isolation: isolate; border-radius: 0; }
+#portfolio .work-block:hover { transform: none; }
+#portfolio .work-image {
+  transform: scale(1);
+  transition: transform var(--play-snap);
+}
+#portfolio .work-viewfinder {
+  position: absolute; inset: 12px; z-index: 1;
+  pointer-events: none; opacity: 0; transform: scale(1.025);
+  transition: opacity var(--play-snap), transform var(--play-snap);
+}
+.work-viewfinder i { position: absolute; width: 14px; height: 14px; border: solid var(--brand-cyan); border-width: 0; }
+.work-viewfinder i:nth-child(1) { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.work-viewfinder i:nth-child(2) { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.work-viewfinder i:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.work-viewfinder i:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+#portfolio .work-play-tag {
+  position: absolute; right: 16px; bottom: 16px; z-index: 2;
+  width: 36px; height: 36px; border: 1px solid var(--brand-cyan); border-radius: 0;
+  display: flex; align-items: center; overflow: hidden; pointer-events: none;
+  background: rgba(34, 36, 42, 0.78); color: #FFFFFF;
+  font: 700 11px/1 "Pretendard Variable", Pretendard, sans-serif;
+  letter-spacing: .1em; white-space: nowrap;
+  transition: width var(--play-snap), background-color var(--play-snap), color var(--play-snap), border-color var(--play-snap);
+}
+.work-play-icon { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; }
+.work-play-icon svg { width: 11px; height: 12px; fill: currentColor; }
+.work-play-word { opacity: 0; transition: opacity var(--play-snap); padding-right: 13px; }
+#portfolio .work-block:focus-visible { outline: 2px solid var(--brand-cyan); outline-offset: 4px; }
+#portfolio .work-block:focus-visible .work-image { transform: scale(1.03); }
+#portfolio .work-block:focus-visible .work-viewfinder { opacity: 1; transform: scale(1); }
+#portfolio .work-block:focus-visible .work-play-tag {
+  width: 88px; background: var(--brand-lime); color: var(--ink); border-color: var(--brand-lime);
+}
+#portfolio .work-block:focus-visible .work-play-word { opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  #portfolio .work-block:hover .work-image { transform: scale(1.03); }
+  #portfolio .work-block:hover .work-viewfinder { opacity: 1; transform: scale(1); }
+  #portfolio .work-block:hover .work-play-tag {
+    width: 88px; background: var(--brand-lime); color: var(--ink); border-color: var(--brand-lime);
+  }
+  #portfolio .work-block:hover .work-play-word { opacity: 1; }
+}
+
+/* Restrained anchors: dark hero CTA, lime viewing CTA, blue editorial markers. */
+#hero .hero-link-primary {
+  border: 1px solid var(--ink); border-left: 2px solid var(--brand-cyan);
+  border-radius: 0; background: var(--ink); color: var(--paper);
+  transition: background-color var(--play-snap), color var(--play-snap), border-color var(--play-snap);
+}
+#hero .hero-link-primary::after { color: var(--brand-lime); }
+#hero .hero-link-primary:hover, #hero .hero-link-primary:focus-visible {
+  background: var(--brand-lime); color: var(--ink); border-color: var(--brand-lime); gap: 9px;
+}
+#hero .hero-link-primary:hover::after, #hero .hero-link-primary:focus-visible::after { color: var(--ink); }
+#hero .hero-link-secondary::after { color: var(--brand-lime); }
+body.home-page .t-label, body.home-page .client-ticker-label,
+body.home-page .proc-idx, body.home-page .svc-num { color: var(--brand-cyan); }
+#portfolio .portfolio-filter { border-bottom-width: 2px; }
+#portfolio .portfolio-filter[aria-pressed="true"] { border-bottom-color: var(--brand-cyan); }
+#clients a.btn-line[href="https://www.youtube.com/@gray_d_lab"] {
+  border-radius: 0; background: var(--brand-lime); border: 1px solid var(--brand-lime); color: var(--ink);
+  transition: border-color var(--play-snap);
+}
+#clients a.btn-line[href="https://www.youtube.com/@gray_d_lab"]::before { display: none; }
+#clients a.btn-line[href="https://www.youtube.com/@gray_d_lab"]:hover,
+#clients a.btn-line[href="https://www.youtube.com/@gray_d_lab"]:focus-visible { color: var(--ink); border-color: var(--brand-cyan); }
+#clients .marquee-clients { background: transparent; box-shadow: none; }
+#clients .marquee-client-item .bullet { border-radius: 0; background: var(--brand-cyan); box-shadow: none; }
+#clients .marquee-client-item .bullet--lime { background: var(--brand-lime); }
+body.home-page .svc-link::after, body.home-page .signature-arrow { color: var(--brand-cyan); }
+
+/* Reduced motion: stable geometry; only the colour of the play control changes. */
+@media (prefers-reduced-motion: reduce) {
+  #portfolio .work-block .work-image, #portfolio .work-block:hover .work-image,
+  #portfolio .work-block:focus-visible .work-image { transform: none; transition: none; }
+  #portfolio .work-block .work-viewfinder { display: none; }
+  #portfolio .work-block .work-play-tag,
+  #portfolio .work-block:hover .work-play-tag,
+  #portfolio .work-block:focus-visible .work-play-tag { width: 36px; transition: none; }
+  #portfolio .work-block .work-play-word { display: none; }
+}

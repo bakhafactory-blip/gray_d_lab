@@ -1,0 +1,87 @@
+[
+  {
+    "video": "AMNMe0Yd7kg",
+    "title": "STILL LOT SS27 ‘NOON’ · 캠페인 필름",
+    "category": "fashion",
+    "meta": "STILL LOT · 캠페인 필름 · 공개 포트폴리오",
+    "spec": {
+      "클라이언트": "STILL LOT",
+      "제작 목적": "SS27 NOON 캠페인 필름"
+    }
+  },
+  {
+    "video": "P7rgJx5XQZU",
+    "title": "KRIS W · 2027 S/S 가상 런웨이",
+    "category": "runway",
+    "meta": "KRIS W · 가상 런웨이 · 자체·가상 브랜드 작업",
+    "spec": {
+      "클라이언트": "KRIS W · 자체·가상 브랜드",
+      "제작 목적": "컬렉션 실루엣과 런웨이 분위기 소개",
+      "담당 범위": "자체·가상 브랜드 포트폴리오"
+    }
+  },
+  {
+    "video": "pOj7f8MGMbI",
+    "title": "BABA FASHION · 2026 WINTER 프리뷰",
+    "category": "fashion",
+    "meta": "BABA FASHION · 브랜드 필름 · 시안·프리뷰",
+    "spec": {
+      "클라이언트": "BABA FASHION",
+      "제작 목적": "시즌 캠페인 콘셉트와 영상 흐름 검토",
+      "담당 범위": "시안·프리뷰 · 콘셉트 기획, 스토리보드, AI 씬 비주얼, 컷 편집·시퀀스 구조화"
+    }
+  },
+  {
+    "video": "aOq5COO2q9Y",
+    "title": "바바더닷컴 · 겨울 코트 스타일",
+    "category": "fashion",
+    "meta": "바바더닷컴 · AI 패션 필름 · 공개 포트폴리오",
+    "spec": {
+      "클라이언트": "바바더닷컴",
+      "제작 목적": "겨울 코트 스타일 영상"
+    }
+  },
+  {
+    "video": "oAetnfvtTP0",
+    "title": "XCLIAM · 2026 F/W 캠페인",
+    "category": "fashion",
+    "meta": "XCLIAM · 패션 캠페인 · 공개 포트폴리오",
+    "spec": {
+      "클라이언트": "XCLIAM",
+      "제작 목적": "2026 F/W 캠페인 영상"
+    }
+  },
+  {
+    "video": "2AHuOuhWm_M",
+    "title": "컬렉션 룩북 · AI 모델 비주얼",
+    "category": "runway",
+    "meta": "가상 컬렉션 · 룩북 · 자체 포트폴리오",
+    "spec": {
+      "제작 목적": "가상 컬렉션 착장과 AI 모델 비주얼 소개",
+      "담당 범위": "자체·가상 컬렉션 포트폴리오"
+    }
+  },
+  {
+    "video": "Bzxwke2d4E0",
+    "title": "신세계 백화점 · 럭셔리 시계 영상",
+    "category": "product",
+    "meta": "신세계 백화점 · 제품 영상 · 기획·AI 제작·마스터링",
+    "spec": {
+      "클라이언트": "신세계 백화점",
+      "제작 목적": "럭셔리 시계 제품 영상",
+      "담당 범위": "콘셉트 기획, AI 이미지·영상 생성, 후반 컷 편집·마스터링"
+    }
+  },
+  {
+    "video": "MylKuELOsVE",
+    "title": "메종드이네스 · 광화문 KT스퀘어 OOH",
+    "category": "product",
+    "meta": "메종드이네스 · OOH · 연출·AI 제작·마스터링",
+    "spec": {
+      "클라이언트": "메종드이네스",
+      "제작 목적": "옥외 전광판용 브랜드 영상",
+      "담당 범위": "미디어월 맞춤 연출, AI 비주얼 생성, 편집·마스터링",
+      "활용 매체": "광화문 KT스퀘어 대형 전광판"
+    }
+  }
+]

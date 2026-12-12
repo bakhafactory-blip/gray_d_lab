@@ -11,12 +11,12 @@
 
 ## 주요 서비스
 
-- [AI 패션쇼·가상 런웨이 영상](https://graydlab.ai.kr/2026-10-18-ai-fashion-show.html): 컬렉션과 모델 워킹, 무대·조명의 연출을 기획하는 AI 패션 영상 제작
-- [AI 룩북·화보](https://graydlab.ai.kr/2026-10-18-ai-fashion-lookbook.html): 시즌 콘셉트에 맞는 AI 모델·착장·배경 구성
-- [AI 광고 영상 제작·AI 브랜드 필름](https://graydlab.ai.kr/2026-10-18-fashion-brand-film.html): 브랜드 메시지와 제품의 특징을 전달하는 광고 영상·브랜드 필름
-- [AI 제품 광고 영상·리테일 OOH](https://graydlab.ai.kr/2026-10-18-retail-ooh-video.html): 제품과 브랜드를 위한 미디어월·매장 사이니지·행사장 LED 영상
-- [AI 기반 패션 디자인 대행·브랜드 컨설팅](https://graydlab.ai.kr/index.html#services): AI를 활용한 패션 디자인과 브랜드 방향에 관한 기획·컨설팅
-- [AI 기업 강의·전문 세미나](https://graydlab.ai.kr/index.html#services): 기업과 실무자를 위한 AI 활용 강의·세미나
+- [AI 패션쇼·가상 런웨이 영상](https://graydlab.ai.kr/services/ai-fashion-show): 컬렉션과 모델 워킹, 무대·조명의 연출을 기획하는 AI 패션 영상 제작
+- [AI 룩북·화보](https://graydlab.ai.kr/services/ai-fashion-lookbook): 시즌 콘셉트에 맞는 AI 모델·착장·배경 구성
+- [AI 광고 영상 제작·AI 브랜드 필름](https://graydlab.ai.kr/services/ai-brand-film): 브랜드 메시지와 제품의 특징을 전달하는 광고 영상·브랜드 필름
+- [AI 제품 광고 영상·리테일 OOH](https://graydlab.ai.kr/services/retail-ooh-video): 제품과 브랜드를 위한 미디어월·매장 사이니지·행사장 LED 영상
+- [AI 기반 패션 디자인 대행·브랜드 컨설팅](https://graydlab.ai.kr/#services): AI를 활용한 패션 디자인과 브랜드 방향에 관한 기획·컨설팅
+- [AI 기업 강의·전문 세미나](https://graydlab.ai.kr/#services): 기업과 실무자를 위한 AI 활용 강의·세미나
 
 ## 제작 과정
 
@@ -24,23 +24,23 @@
 
 ## 제작 가이드
 
-- [AI 광고 영상 제작 가이드 — 제품 광고에서 AI와 실사 촬영을 고르는 기준](https://graydlab.ai.kr/2026-12-09-ai-product-ad-video-guide.html)
-- [AI 광고 영상 제작 가이드 — 브랜드 필름의 메시지와 활용 매체 정하기](https://graydlab.ai.kr/2026-12-09-ai-ad-brand-film-planning.html)
-- [AI 모델로 쇼핑몰·룩북 촬영할 때, 얼굴이 매번 달라진다면? 브랜드 전속 AI 모델 만드는 법](https://graydlab.ai.kr/2026-12-05-brand-exclusive-ai-model.html)
-- [AI 화보·광고 영상 제작 의뢰 전, 브랜드 담당자가 가장 많이 묻는 4가지](https://graydlab.ai.kr/2026-12-05-ai-editorial-video-consultation-faq.html)
-- [AI 광고 영상 제작, 실사 촬영과 무엇이 다를까? 비용 구조·기간 비교](https://graydlab.ai.kr/2026-11-22-ai-ad-video-vs-live-shooting.html)
-- [AI 영상 제작 업체 선택 기준 7가지](https://graydlab.ai.kr/2026-11-21-ai-video-production-company-criteria.html)
-- [AI 광고 영상 제작, 직접 만들까 업체에 맡길까](https://graydlab.ai.kr/2026-11-21-ai-ad-video-diy-vs-studio.html)
-- [팝업스토어 사이니지 vs 행사 오프닝 영상, 같은 재킷인데 왜 두 편이 필요할까?](https://graydlab.ai.kr/2026-11-16-popup-signage-vs-event-opening.html)
-- [룩북 촬영 vs AI 화보, 패션 브랜드는 무엇을 선택해야 할까?](https://graydlab.ai.kr/2026-11-13-lookbook-vs-ai-fashion-editorial.html)
-- [AI 패션 영상은 어떻게 만들어질까? 디렉터가 답한 제작 과정 4단계](https://graydlab.ai.kr/2026-11-13-ai-fashion-video-process.html)
-- [AI 영상 제작 비용, 패션 영상 견적을 결정하는 3가지](https://graydlab.ai.kr/2026-11-12-ai-fashion-video-cost.html)
+- [AI 광고 영상 제작 가이드 — 제품 광고에서 AI와 실사 촬영을 고르는 기준](https://graydlab.ai.kr/guides/ai-product-ad-video-guide)
+- [AI 광고 영상 제작 가이드 — 브랜드 필름의 메시지와 활용 매체 정하기](https://graydlab.ai.kr/guides/ai-ad-brand-film-planning)
+- [AI 모델로 쇼핑몰·룩북 촬영할 때, 얼굴이 매번 달라진다면? 브랜드 전속 AI 모델 만드는 법](https://graydlab.ai.kr/guides/brand-exclusive-ai-model)
+- [AI 화보·광고 영상 제작 의뢰 전, 브랜드 담당자가 가장 많이 묻는 4가지](https://graydlab.ai.kr/guides/ai-editorial-video-consultation-faq)
+- [AI 광고 영상 제작, 실사 촬영과 무엇이 다를까? 비용 구조·기간 비교](https://graydlab.ai.kr/guides/ai-ad-video-vs-live-shooting)
+- [AI 영상 제작 업체 선택 기준 7가지](https://graydlab.ai.kr/guides/ai-video-production-company-criteria)
+- [AI 광고 영상 제작, 직접 만들까 업체에 맡길까](https://graydlab.ai.kr/guides/ai-ad-video-diy-vs-studio)
+- [팝업스토어 사이니지 vs 행사 오프닝 영상, 같은 재킷인데 왜 두 편이 필요할까?](https://graydlab.ai.kr/guides/popup-signage-vs-event-opening)
+- [룩북 촬영 vs AI 화보, 패션 브랜드는 무엇을 선택해야 할까?](https://graydlab.ai.kr/guides/lookbook-vs-ai-fashion-editorial)
+- [AI 패션 영상은 어떻게 만들어질까? 디렉터가 답한 제작 과정 4단계](https://graydlab.ai.kr/guides/ai-fashion-video-process)
+- [AI 영상 제작 비용, 패션 영상 견적을 결정하는 3가지](https://graydlab.ai.kr/guides/ai-fashion-video-cost)
 
 ## 스튜디오와 제작 사례
 
-- [스튜디오 소개](https://graydlab.ai.kr/2026-10-18-studio.html)
-- [제작 사례 및 담당 범위](https://graydlab.ai.kr/2026-10-18-projects.html)
-- [제작 문의](https://graydlab.ai.kr/2026-10-18-inquiry.html)
+- [스튜디오 소개](https://graydlab.ai.kr/studio)
+- [제작 사례 및 담당 범위](https://graydlab.ai.kr/projects)
+- [제작 문의](https://graydlab.ai.kr/inquiry)
 
 ## 공식 채널
 

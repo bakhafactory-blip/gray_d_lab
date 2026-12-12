@@ -1,0 +1,198 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/2026-10-18-studio.html",
+      "destination": "/studio",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-projects.html",
+      "destination": "/projects",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-inquiry.html",
+      "destination": "/inquiry",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-ai-fashion-show.html",
+      "destination": "/services/ai-fashion-show",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-ai-fashion-lookbook.html",
+      "destination": "/services/ai-fashion-lookbook",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-fashion-brand-film.html",
+      "destination": "/services/ai-brand-film",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-10-18-retail-ooh-video.html",
+      "destination": "/services/retail-ooh-video",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-12-production-guides.html",
+      "destination": "/guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/kris-w.html",
+      "destination": "/kris-w",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-09-privacy-notice.html",
+      "destination": "/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-09-ai-product-ad-video-guide.html",
+      "destination": "/guides/ai-product-ad-video-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-09-ai-ad-brand-film-planning.html",
+      "destination": "/guides/ai-ad-brand-film-planning",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-05-brand-exclusive-ai-model.html",
+      "destination": "/guides/brand-exclusive-ai-model",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-05-ai-editorial-video-consultation-faq.html",
+      "destination": "/guides/ai-editorial-video-consultation-faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-22-ai-ad-video-vs-live-shooting.html",
+      "destination": "/guides/ai-ad-video-vs-live-shooting",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-21-ai-video-production-company-criteria.html",
+      "destination": "/guides/ai-video-production-company-criteria",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-21-ai-ad-video-diy-vs-studio.html",
+      "destination": "/guides/ai-ad-video-diy-vs-studio",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-16-popup-signage-vs-event-opening.html",
+      "destination": "/guides/popup-signage-vs-event-opening",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-13-lookbook-vs-ai-fashion-editorial.html",
+      "destination": "/guides/lookbook-vs-ai-fashion-editorial",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-13-ai-fashion-video-process.html",
+      "destination": "/guides/ai-fashion-video-process",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-11-12-ai-fashion-video-cost.html",
+      "destination": "/guides/ai-fashion-video-cost",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/studio",
+      "destination": "/2026-10-18-studio.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/2026-10-18-projects.html"
+    },
+    {
+      "source": "/inquiry",
+      "destination": "/2026-10-18-inquiry.html"
+    },
+    {
+      "source": "/services/ai-fashion-show",
+      "destination": "/2026-10-18-ai-fashion-show.html"
+    },
+    {
+      "source": "/services/ai-fashion-lookbook",
+      "destination": "/2026-10-18-ai-fashion-lookbook.html"
+    },
+    {
+      "source": "/services/ai-brand-film",
+      "destination": "/2026-10-18-fashion-brand-film.html"
+    },
+    {
+      "source": "/services/retail-ooh-video",
+      "destination": "/2026-10-18-retail-ooh-video.html"
+    },
+    {
+      "source": "/guides",
+      "destination": "/2026-11-12-production-guides.html"
+    },
+    {
+      "source": "/kris-w",
+      "destination": "/kris-w.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/2026-12-09-privacy-notice.html"
+    },
+    {
+      "source": "/guides/ai-product-ad-video-guide",
+      "destination": "/2026-12-09-ai-product-ad-video-guide.html"
+    },
+    {
+      "source": "/guides/ai-ad-brand-film-planning",
+      "destination": "/2026-12-09-ai-ad-brand-film-planning.html"
+    },
+    {
+      "source": "/guides/brand-exclusive-ai-model",
+      "destination": "/2026-12-05-brand-exclusive-ai-model.html"
+    },
+    {
+      "source": "/guides/ai-editorial-video-consultation-faq",
+      "destination": "/2026-12-05-ai-editorial-video-consultation-faq.html"
+    },
+    {
+      "source": "/guides/ai-ad-video-vs-live-shooting",
+      "destination": "/2026-11-22-ai-ad-video-vs-live-shooting.html"
+    },
+    {
+      "source": "/guides/ai-video-production-company-criteria",
+      "destination": "/2026-11-21-ai-video-production-company-criteria.html"
+    },
+    {
+      "source": "/guides/ai-ad-video-diy-vs-studio",
+      "destination": "/2026-11-21-ai-ad-video-diy-vs-studio.html"
+    },
+    {
+      "source": "/guides/popup-signage-vs-event-opening",
+      "destination": "/2026-11-16-popup-signage-vs-event-opening.html"
+    },
+    {
+      "source": "/guides/lookbook-vs-ai-fashion-editorial",
+      "destination": "/2026-11-13-lookbook-vs-ai-fashion-editorial.html"
+    },
+    {
+      "source": "/guides/ai-fashion-video-process",
+      "destination": "/2026-11-13-ai-fashion-video-process.html"
+    },
+    {
+      "source": "/guides/ai-fashion-video-cost",
+      "destination": "/2026-11-12-ai-fashion-video-cost.html"
+    }
+  ]
+}

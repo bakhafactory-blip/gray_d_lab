@@ -5,11 +5,14 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const origin = "https://graydlab.ai.kr";
+const publicPaths = JSON.parse(await readFile(new URL("2026-12-12-public-paths.json", import.meta.url), "utf8"));
+function publicPath(path) { return publicPaths[path] || "/" + path.replace(/^\/+/, ""); }
+
 const suffix = "그레이디랩 (GRaY D. Lab)";
 const author = {
   "@type": "Person",
   name: "감우식 (Kris W)",
-  url: origin + "/kris-w.html"
+  url: origin + "/kris-w"
 };
 
 function escape(value) {
@@ -30,11 +33,11 @@ function updateRegion(html, name, content) {
 }
 
 function link(path, text) {
-  return '<a href="/' + escape(path) + '">' + escape(text) + "</a>";
+  return '<a href="' + escape(publicPath(path)) + '">' + escape(text) + "</a>";
 }
 
 function publishPost(html, post, related, guidePath) {
-  const url = origin + "/" + post.path;
+  const url = origin + publicPath(post.path);
   const title = post.metaTitle || post.title + " | " + suffix;
   const meta = (key, value) =>
     '<meta ' + (key.startsWith("og:") ? "property" : "name") + '="' + key + '" content="' + escape(value) + '">';
@@ -52,7 +55,7 @@ function publishPost(html, post, related, guidePath) {
   };
   const breadcrumb = { "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "홈", item: origin + "/" },
-    { "@type": "ListItem", position: 2, name: "제작 가이드", item: origin + "/" + guidePath },
+    { "@type": "ListItem", position: 2, name: "제작 가이드", item: origin + publicPath(guidePath) },
     { "@type": "ListItem", position: 3, name: post.title, item: url }
   ] };
   const graph = { "@context": "https://schema.org", "@graph": [schema, breadcrumb] };
@@ -80,7 +83,7 @@ function publishPost(html, post, related, guidePath) {
     JSON.stringify(graph, null, 2).replace(/</g, "\\u003c") + "\n</script>");
   html = updateRegion(html, "title", "<h1>" + escape(post.title) + "</h1>");
   return updateRegion(html, "footer", [
-    "<div class=\"post-outro\">\n  <p><strong>그레이디랩(GRaY D. Lab)</strong>은 AI 패션·광고 영상을 제작하는 스튜디오입니다. 기획·스토리보드·AI 비주얼 생성·편집·마스터링까지 직접 수행합니다.</p>\n  <p>글: 감우식(Kris W) · <a href=\"/kris-w.html\">프로필</a> · <a href=\"/2026-10-18-inquiry.html\">제작 문의</a> · <a href=\"/2026-10-18-projects.html\">제작 사례</a></p>\n  <p>채널: <a href=\"https://www.youtube.com/@gray_d_lab\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.instagram.com/gray_d_lab/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://blog.naver.com/gray_d_lab\" target=\"_blank\" rel=\"noopener\">네이버 블로그</a></p>\n</div>",
+    "<div class=\"post-outro\">\n  <p><strong>그레이디랩(GRaY D. Lab)</strong>은 AI 패션·광고 영상을 제작하는 스튜디오입니다. 기획·스토리보드·AI 비주얼 생성·편집·마스터링까지 직접 수행합니다.</p>\n  <p>글: 감우식(Kris W) · <a href=\"/kris-w\">프로필</a> · <a href=\"/inquiry\">제작 문의</a> · <a href=\"/projects\">제작 사례</a></p>\n  <p>채널: <a href=\"https://www.youtube.com/@gray_d_lab\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.instagram.com/gray_d_lab/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://blog.naver.com/gray_d_lab\" target=\"_blank\" rel=\"noopener\">네이버 블로그</a></p>\n</div>",
     '<nav aria-labelledby="related-guides-title">',
     '  <h2 id="related-guides-title">함께 보면 좋은 제작 가이드</h2>',
     ...(related.length ? [
@@ -109,7 +112,7 @@ function card(post, heading, withDate = false) {
 }
 
 function sitemapEntry(path, date) {
-  return "  <url><loc>" + escape(origin + "/" + path) + "</loc><lastmod>" +
+  return "  <url><loc>" + escape(origin + publicPath(path)) + "</loc><lastmod>" +
     escape(date) + "</lastmod></url>";
 }
 
@@ -132,7 +135,7 @@ function rssBody(html, url) {
 
 function rssFeed(posts, articles, guidePath) {
   const items = posts.slice(0, 20).map(post => {
-    const url = origin + "/" + post.path;
+    const url = origin + publicPath(post.path);
     const published = new Date(post.published + "T00:00:00+09:00").toUTCString();
     return [
       "    <item>",
@@ -150,7 +153,7 @@ function rssFeed(posts, articles, guidePath) {
     '<rss version="2.0">',
     "  <channel>",
     "    <title>그레이디랩 (GRaY D. Lab) 제작 가이드</title>",
-    "    <link>" + escape(origin + "/" + guidePath) + "</link>",
+    "    <link>" + escape(origin + publicPath(guidePath)) + "</link>",
     "    <description>패션 브랜드와 대행사 실무자를 위한 AI 영상 제작 가이드</description>",
     "    <language>ko</language>",
     ...items,

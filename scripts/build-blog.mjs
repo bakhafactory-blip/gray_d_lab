@@ -3,6 +3,7 @@
 // New article HTML must contain blog:head, blog:schema, blog:title and
 // blog:footer comment pairs. Edit the prose outside these generated regions.
 import { readFile, writeFile } from "node:fs/promises";
+import { sharedFooter, guideDateUI } from "./2026-12-13-footer-component.mjs";
 
 const origin = "https://graydlab.ai.kr";
 const publicPaths = JSON.parse(await readFile(new URL("2026-12-12-public-paths.json", import.meta.url), "utf8"));
@@ -124,6 +125,8 @@ function rssBody(html, url) {
   if (first < 0 || last < first) throw new Error("Missing RSS article body: " + url);
 
   return html.slice(first + start.length, last)
+    // Publication dates stay in RSS while remaining hidden in the article UI.
+    .replace(/<span class="guide-published" hidden>([\s\S]*?)<\/span>/g, "$1")
     // The title and footer markers can sit outside different layout wrappers.
     .replace(/<\/?div\b[^>]*>/gi, "")
     .replace(/<(?:a|img)\b[^>]*>/gi, tag =>
@@ -196,12 +199,22 @@ export function generateBlog(files, { guidePath, guideModified, posts }) {
     ...orderedPosts.map(post => sitemapEntry(post.path, post.modified || post.published))
   ].join("\n"));
   output["rss.xml"] = rssFeed(orderedPosts, output, guidePath);
+  // Every page uses the same compiled footer and its shared assets.
+  for (const [path, source] of Object.entries(files)) {
+    if (!path.endsWith(".html")) continue;
+    let page = output[path] ?? source;
+    const route = publicPath(path);
+    if (route === "/guides" || route.startsWith("/guides/")) {
+      page = guideDateUI(page, route === "/guides" ? "guide-index" : "guide-article");
+    }
+    output[path] = sharedFooter(page);
+  }
   return output;
 }
 
 const root = new URL("../", import.meta.url);
 const data = JSON.parse(await readFile(new URL("scripts/blog-posts.json", root), "utf8"));
-const paths = ["index.html", "sitemap.xml", data.guidePath, ...data.posts.map(post => post.path)];
+const paths = [...new Set(["index.html", "sitemap.xml", ...Object.keys(publicPaths), data.guidePath, ...data.posts.map(post => post.path)])];
 const files = Object.fromEntries(await Promise.all(paths.map(async path =>
   [path, (await readFile(new URL(path, root), "utf8")).replace(/\r\n/g, "\n")]
 )));

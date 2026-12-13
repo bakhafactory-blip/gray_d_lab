@@ -1,0 +1,65 @@
+/* One footer component for home and every permanent subpage. */
+body footer.site-footer {
+  box-sizing: border-box; width: 100%; max-width: none; margin: 0;
+  padding: 55px var(--gutter, clamp(22px,4vw,64px));
+  background: #F1F1EF; color: #62646E;
+  font: 400 13px/1.75 "Pretendard Variable", Pretendard, sans-serif;
+  letter-spacing: -.005em; text-align: center; border: 0;
+}
+body footer.site-footer *, body footer.site-footer *::before, body footer.site-footer *::after { box-sizing: border-box; }
+body footer.site-footer > div, body footer.site-footer > p { max-width: none; margin: 0; }
+body footer.site-footer p { max-width: none; margin: 0; padding: 0; font: inherit; color: inherit; text-align: center; }
+body footer.site-footer .footer-logo {
+  display: block; width: auto; height: 92px; max-height: none; max-width: 100%;
+  margin: 0 auto 26px; border: 0; object-fit: contain;
+  mix-blend-mode: darken; filter: brightness(1.09); opacity: 1;
+}
+body footer.site-footer strong { color: #0090EA; font-weight: 700; }
+body footer.site-footer .footer-rule { display: none; }
+body footer.site-footer .footer-channels {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  gap: 10px 24px; margin: 18px 0; padding: 0; font: inherit;
+}
+body footer.site-footer .footer-contact-links {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  gap: 10px 22px; margin: 0; padding: 0;
+}
+body footer.site-footer.site-footer a,
+body:not(.home-page) footer.site-footer.site-footer a,
+body footer.site-footer.site-footer a:visited,
+body:not(.home-page) footer.site-footer.site-footer a:visited {
+  display: inline-flex; max-width: 100%; color: #0090EA;
+  font: inherit; text-decoration: none; border: 0;
+  overflow-wrap: anywhere; white-space: nowrap;
+}
+body footer.site-footer.site-footer a:hover {
+  color: #0090EA; text-decoration: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 4px;
+}
+body footer.site-footer a:focus-visible { outline: 2px solid #0090EA; outline-offset: 4px; }
+body footer.site-footer .business-details { margin: 0; font: inherit; color: #62646E; }
+body footer.site-footer #grayd-analytics-settings {
+  display: block; margin: 18px auto 0; padding: 8px 12px;
+  border: 0; border-radius: 0; background: transparent; color: #62646E;
+  font: inherit; text-decoration: none; cursor: pointer;
+}
+body footer.site-footer #grayd-analytics-settings:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+body.guide-index main > .card {
+  padding: clamp(24px,3vw,36px); margin: 0 0 18px; border-radius: 0;
+  background: #FFFFFF; border: 0;
+}
+body.guide-index main > .card > h2 { margin: 0 0 14px; font-size: clamp(21px,2.1vw,29px); line-height: 1.4; letter-spacing: -.035em; }
+body.guide-index main > .card > p { margin: 0; color: var(--ink-mid,#52545E); font-size: 15px; line-height: 1.85; }
+body.guide-index main > .card h2 a, body.guide-index main > .card h2 a:visited {
+  color: var(--ink,#424242); text-decoration: none; border: 0;
+  transition: color 180ms ease;
+}
+body.guide-index main > .card h2 a:hover { color: #0090EA; text-decoration: none; }
+.guide-published[hidden] { display: none !important; }
+@media(max-width:600px) {
+  body footer.site-footer .footer-logo { height: 74px; }
+  body footer.site-footer .footer-channels { gap: 8px 18px; }
+  body footer.site-footer .footer-contact-links { gap: 8px 18px; }
+  body.guide-index main > .card { margin-bottom: 14px; }
+}
+@media(prefers-reduced-motion:reduce) { body.guide-index main > .card h2 a { transition: none; } }

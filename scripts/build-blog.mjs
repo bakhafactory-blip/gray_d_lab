@@ -51,7 +51,8 @@ function publishPost(html, post, related, guidePath) {
     ...(post.modified ? { dateModified: post.modified } : {}),
     mainEntityOfPage: url,
     image: post.image,
-    author,
+    author: post.sourceManuscript ? { ...author, affiliation: { "@id": origin + "/#organization", "@type": "Organization", name: "GRaY D. Lab" } } : author,
+    ...(post.tags ? { keywords: post.tags } : {}),
     publisher: { "@type": "Organization", "@id": origin + "/#organization", name: "그레이디랩 (GRaY D. Lab)", url: origin + "/" }
   };
   const breadcrumb = { "@type": "BreadcrumbList", itemListElement: [
@@ -77,14 +78,15 @@ function publishPost(html, post, related, guidePath) {
     meta("og:description", post.description),
     meta("og:url", url),
     meta("og:site_name", "GRaY D. Lab"),
-    meta("og:image", post.ogImage)
+    meta("og:image", post.ogImage),
+    ...(post.tags ? [meta("keywords", post.tags), meta("twitter:image", post.ogImage)] : [])
   ].join("\n"));
   html = updateRegion(html, "schema",
     '<script type="application/ld+json">\n' +
     JSON.stringify(graph, null, 2).replace(/</g, "\\u003c") + "\n</script>");
   html = updateRegion(html, "title", "<h1>" + escape(post.title) + "</h1>");
   return updateRegion(html, "footer", [
-    "<div class=\"post-outro\">\n  <p><strong>그레이디랩(GRaY D. Lab)</strong>은 AI 패션·광고 영상을 제작하는 스튜디오입니다. 기획·스토리보드·AI 비주얼 생성·편집·마스터링까지 직접 수행합니다.</p>\n  <p>글: 감우식(Kris W) · <a href=\"/kris-w\">프로필</a> · <a href=\"/projects\">제작 사례</a></p>\n  <p>채널: <a href=\"https://www.youtube.com/@gray_d_lab\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.instagram.com/gray_d_lab/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://blog.naver.com/gray_d_lab\" target=\"_blank\" rel=\"noopener\">네이버 블로그</a></p>\n</div>",
+    ...(post.sourceManuscript ? [] : ["<div class=\"post-outro\">\n  <p><strong>그레이디랩(GRaY D. Lab)</strong>은 AI 패션·광고 영상을 제작하는 스튜디오입니다. 기획·스토리보드·AI 비주얼 생성·편집·마스터링까지 직접 수행합니다.</p>\n  <p>글: 감우식(Kris W) · <a href=\"/kris-w\">프로필</a> · <a href=\"/projects\">제작 사례</a></p>\n  <p>채널: <a href=\"https://www.youtube.com/@gray_d_lab\" target=\"_blank\" rel=\"noopener\">YouTube</a> · <a href=\"https://www.instagram.com/gray_d_lab/\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://blog.naver.com/gray_d_lab\" target=\"_blank\" rel=\"noopener\">네이버 블로그</a></p>\n</div>"]),
     '<nav aria-labelledby="related-guides-title">',
     '  <h2 id="related-guides-title">함께 보면 좋은 제작 가이드</h2>',
     ...(related.length ? [
@@ -176,7 +178,7 @@ export function generateBlog(files, { guidePath, guideModified, posts }) {
       throw new Error("Invalid article dates: " + post.path);
     }
     seen.add(post.path);
-    const related = orderedPosts.filter(item => item.path !== post.path).slice(0, post.relatedCount ?? 2);
+    const related = orderedPosts.filter(item => item.path !== post.path && !item.sourceManuscript).slice(0, post.relatedCount ?? 2);
     output[post.path] = publishPost(files[post.path], post, related, guidePath);
   }
   output[guidePath] = updateRegion(files[guidePath], "listing",
@@ -185,7 +187,7 @@ export function generateBlog(files, { guidePath, guideModified, posts }) {
     '<section id="latest-production-guides" class="home-seo" aria-labelledby="latest-production-guides-title">',
     '  <h2 id="latest-production-guides-title">최신 제작 가이드</h2>',
     '  <div class="grid">',
-    ...orderedPosts.slice(0, 2).map(post => "    " + card(post, "h3")),
+    ...orderedPosts.filter(post => !post.sourceManuscript).slice(0, 2).map(post => "    " + card(post, "h3")),
     "  </div>",
     "  <p>" + link(guidePath, "제작 가이드 전체 보기") + ' · <a href="https://blog.naver.com/gray_d_lab" target="_blank" rel="noopener">네이버 블로그에서 더 보기 ↗</a></p>',
     "</section>"

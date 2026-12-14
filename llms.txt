@@ -4,7 +4,7 @@
 
 - 상세 문서: https://graydlab.ai.kr/llms-full.txt
 - 공식 사이트: https://graydlab.ai.kr/
-- 최종 갱신: 2026-12-12
+- 최종 갱신: 2026-12-14
 - 이메일: bakhafactory@gmail.com
 - 전화: +82-10-7773-4857
 - 카카오톡 문의: https://open.kakao.com/me/graydlab
@@ -49,3 +49,9 @@
 - Naver Blog: https://blog.naver.com/gray_d_lab
 
 동명 기업 graydlab.com과 구분되는 AI 패션·광고 영상 제작 스튜디오입니다. 공식 LinkedIn과 Google Business Profile URL은 검증되지 않아 추가하지 않았습니다.
+
+## 제작 가이드 추가
+
+- [AI 패션 영상 제작 업체, 어떻게 골라야 할까? 브랜드 담당자가 꼭 확인할 5가지 기준](https://graydlab.ai.kr/guides/ai-fashion-video-production-company-checklist): AI 패션 영상 제작 업체를 고를 때 확인할 5가지 — 포트폴리오 일관성, 기획력, 제품 재현, 진행 방식, 사용 범위와 AI 표기. 브랜드 담당자용 체크리스트로 정리했습니다.
+- [브랜드 홍보영상·제품 광고 영상, AI로 만들어도 될까? 잘 맞는 경우와 준비할 것](https://graydlab.ai.kr/guides/ai-brand-promotional-video-product-ad): AI 홍보영상과 AI 제품 광고 영상이 잘 맞는 경우와 아직 어려운 경우, 사용처별 비율·길이, 의뢰 전 준비할 것과 제작 과정을 정리했습니다.
+- [AI 브랜드 필름·광고 영상 발주 전 꼭 체크할 5가지 — 견적 변수·납품 규격·수정 범위·저작권 정리](https://graydlab.ai.kr/guides/ai-brand-film-ad-video-order-checklist): AI 브랜드 필름 제작, AI 광고 영상 제작 업체를 알아보기 전에 정리할 5가지 — 목적·사용처, 견적 변수, 납품 규격, 제작 기간, 수정·사용 범위.

@@ -107,6 +107,26 @@
       "source": "/2026-11-12-ai-fashion-video-cost.html",
       "destination": "/guides/ai-fashion-video-cost",
       "statusCode": 301
+    },
+    {
+      "source": "/2026-12-14-ai-fashion-video-production-company-checklist.html",
+      "destination": "/guides/ai-fashion-video-production-company-checklist",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-14-ai-brand-promotional-video-product-ad.html",
+      "destination": "/guides/ai-brand-promotional-video-product-ad",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026-12-14-ai-brand-film-ad-video-order-checklist.html",
+      "destination": "/guides/ai-brand-film-ad-video-order-checklist",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
     }
   ],
   "rewrites": [

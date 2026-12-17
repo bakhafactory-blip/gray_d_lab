@@ -210,7 +210,23 @@ export function generateBlog(files, { guidePath, guideModified, posts }) {
   return output;
 }
 
+// Reject missing or conflicting source-to-canonical redirects before generating files.
+export function validateCanonicalRedirects(config, routes) {
+  const expected = [["/index.html", "/"], ...Object.entries(routes).map(
+    ([file, route]) => ["/" + file.replace(/^\/+/, ""), route]
+  )];
+  for (const [source, destination] of expected) {
+    const rules = (config.redirects ?? []).filter(rule => rule.source === source);
+    if (rules.length !== 1 || rules[0].destination !== destination ||
+        rules[0].statusCode !== 301 || "permanent" in rules[0]) {
+      throw new Error("Expected one HTTP 301 redirect: " + source + " -> " + destination);
+    }
+  }
+}
+
 const root = new URL("../", import.meta.url);
+const routing = JSON.parse(await readFile(new URL("vercel.json", root), "utf8"));
+validateCanonicalRedirects(routing, publicPaths);
 const data = JSON.parse(await readFile(new URL("scripts/blog-posts.json", root), "utf8"));
 const paths = [...new Set(["index.html", "sitemap.xml", ...Object.keys(publicPaths), data.guidePath, ...data.posts.map(post => post.path)])];
 const files = Object.fromEntries(await Promise.all(paths.map(async path =>

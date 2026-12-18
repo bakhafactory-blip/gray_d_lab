@@ -28,3 +28,11 @@ body #grayd-consent{border-radius:0;box-shadow:none}body #grayd-consent button{b
 h1,h2,h3,p{word-break:keep-all;overflow-wrap:break-word}
 
 body #grayd-consent a{color:var(--ink)}
+
+/* Logo lime for the inquiry control's interactive state. */
+body #mainNav .nav-links a.nav-cta:hover,
+body #mainNav .nav-links a.nav-cta:focus-visible,
+body #mobileMenu a.nav-cta:hover,
+body #mobileMenu a.nav-cta:focus-visible {
+  background: var(--ink); border-color: var(--ink); color: #DAFC4B;
+}

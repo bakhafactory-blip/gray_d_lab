@@ -168,15 +168,15 @@
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "그레이디랩 AI 패션 비주얼 쇼릴",
-  "description": "그레이디랩(GRaY D. Lab) AI 패션 비주얼 스튜디오의 대표 쇼릴. AI 패션쇼, 가상 룩북, 브랜드 광고 영상 제작 포트폴리오.",
-  "thumbnailUrl": "https://graydlab.ai.kr/2026-12-09-hero-color-poster.jpg",
-  "contentUrl": "https://graydlab.ai.kr/2026-12-09-hero-desktop-color.mp4",
-  "uploadDate": "2026-12-09T22:07:20+09:00",
+  "name": "THE SEAM — Silver Edition | GRaY D. Lab",
+  "description": "그레이디랩의 37초 AI 패션 필름. 방을 지날 때마다 바뀌는 옷과 빛을 따라 숲으로 이어집니다.",
+  "thumbnailUrl": "https://graydlab.ai.kr/2026-12-31-silver-poster.jpg",
+  "contentUrl": "https://graydlab.ai.kr/2026-12-31-silver-720.mp4",
+  "uploadDate": "2026-12-31T21:35:42+09:00",
   "publisher": {
     "@id": "https://graydlab.ai.kr/#organization"
   },
-  "duration": "PT26.6S"
+  "duration": "PT37S"
 }</script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -443,8 +443,9 @@
 
 <!-- 1. HERO -->
 <section id="hero">
-  <video autoplay muted loop playsinline preload="metadata" poster="/2026-12-09-hero-color-poster.jpg" aria-label="그레이디랩 AI 패션 비주얼 쇼릴 영상">
-    <source src="/2026-12-09-hero-mobile-color.mp4" media="(max-width: 767px)" type="video/mp4" /><source src="/2026-12-09-hero-desktop-color.mp4" type="video/mp4" />
+  <video autoplay muted loop playsinline preload="metadata" poster="/2026-12-31-silver-poster.jpg" aria-label="THE SEAM — Silver Edition, 그레이디랩 AI 패션 필름">
+    <source src="/2026-12-31-silver-1080-av1.mp4" type='video/mp4; codecs="av01.0.08M.08, mp4a.40.2"' />
+    <source src="/2026-12-31-silver-720.mp4" type="video/mp4" />
   </video>
   <div class="hero-inner">
     <div>
@@ -1215,7 +1216,14 @@ const foot=document.querySelector('footer video');function loadFooter(){if(!foot
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){loadFooter();io.disconnect()}},{rootMargin:'150px'});io.observe(foot)}else loadFooter()}
 // Avoid competing soundtracks when a project opens; restore only if previously playing.
 let resumeHero=false;const modal=document.getElementById('videoModal');new MutationObserver(()=>{if(modal.classList.contains('open')){resumeHero=!v.paused;v.pause()}else if(resumeHero){resumeHero=false;v.play().catch(syncVideo)}}).observe(modal,{attributes:true,attributeFilter:['class']});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){v.pause();foot.pause()}});
+let resumeAfterHide=false;
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){resumeAfterHide=!v.paused;v.pause();foot.pause();return;}
+  if(resumeAfterHide&&!modal.classList.contains('open')){
+    v.play().catch(()=>{v.muted=true;soundLabel();v.play().catch(syncVideo)});
+  }
+  resumeAfterHide=false;
+});
 })();
 </script><script src="/2026-10-18-measurement.js"></script></body>
 </html>

@@ -21,21 +21,21 @@
 
 https://graydlab.ai.kr/services/ai-fashion-show
 
-### AI 룩북·화보
+### AI 룩북·패션 화보 영상 제작
 
-시즌 콘셉트에 맞는 AI 모델·착장·배경 구성
+시즌 컬렉션과 착장을 브랜드 콘셉트에 맞는 룩북·패션 화보 영상으로 제작
 
 https://graydlab.ai.kr/services/ai-fashion-lookbook
 
-### AI 광고 영상 제작·AI 브랜드 필름
+### AI 브랜드 필름·패션 캠페인 영상 제작
 
 브랜드 메시지와 제품의 특징을 전달하는 광고 영상·브랜드 필름
 
 https://graydlab.ai.kr/services/ai-brand-film
 
-### AI 제품 광고 영상·리테일 OOH
+### AI 리테일·OOH·행사 영상 제작
 
-제품과 브랜드를 위한 미디어월·매장 사이니지·행사장 LED 영상
+백화점·팝업스토어·행사 공간의 대형 LED 스크린, OOH 및 디지털 사이니지 영상
 
 https://graydlab.ai.kr/services/retail-ooh-video
 
@@ -60,7 +60,7 @@ https://graydlab.ai.kr/#services
 
 ## 제작 기준
 
-- 일반적인 캠페인 영상은 계약 후 약 3주를 기준으로 범위·자료·피드백 일정에 따라 협의합니다. 이 기준을 개별 사례의 실제 소요 기간으로 적용하지 않습니다.
+- 30초 이상~1분 미만 영상은 약 2주, 1~2분 영상은 약 3주를 기준으로 범위·자료·피드백 일정에 따라 협의합니다. 이 기준을 개별 사례의 실제 소요 기간으로 적용하지 않습니다.
 - 영상 길이, 착장·장면 수, 표현 수준, 기획 범위, 활용 매체, 버전 수를 확인해 개별 견적을 안내합니다.
 - 최종 규격과 수정·사용 범위, 작업 원본 제공 여부는 프로젝트별로 협의합니다.
 
@@ -119,6 +119,13 @@ https://graydlab.ai.kr/#services
 - 활용 매체: 광화문 KT스퀘어 대형 전광판
 - 영상: https://youtu.be/MylKuELOsVE
 
+### 아이디헤어 · 코엑스 오디토리움 행사 영상 2편
+
+- 활용 매체: 코엑스 오디토리움 20m × 6m 대형 LED 스크린 (10:3)
+- AI 팝아트 영상: https://youtu.be/W5WPumca7Mo
+- AI 패션 무드 필름: https://youtu.be/m7_sDO2yhM0
+- 관련 서비스: https://graydlab.ai.kr/services/retail-ooh-video
+
 확인되지 않은 클라이언트·활용 매체·소요 기간은 각 사례에서 생략했습니다. BABA FASHION은 시안·프리뷰이며 최종 캠페인 납품으로 표시하지 않습니다.
 
 ## 자주 묻는 질문
@@ -141,7 +148,7 @@ https://graydlab.ai.kr/#services
 
 ### 제작 기간은 얼마나 걸리나요?
 
-일반적인 캠페인 영상은 계약 후 약 3주가 기준입니다. 기획 범위와 결과물 수량, 수정 일정에 따라 달라지므로 희망 납품일과 준비된 자료를 알려주시면 진행 가능한 일정을 확인해드립니다.
+30초 이상~1분 미만 영상은 약 2주, 1~2분 영상은 약 3주가 기준입니다. 기획 범위와 결과물 수량, 수정 일정에 따라 달라지므로 희망 납품일과 준비된 자료를 알려주시면 진행 가능한 일정을 확인해드립니다.
 
 ### 실제 모델·촬영 세트 없이 어떻게 제작하나요?
 
@@ -158,15 +165,15 @@ AI 영상 제작 외에도 AI 기반 패션 디자인 대행 및 브랜드 컨�
 - [AI 모델로 쇼핑몰·룩북 촬영할 때, 얼굴이 매번 달라진다면? 브랜드 전속 AI 모델 만드는 법](https://graydlab.ai.kr/guides/brand-exclusive-ai-model)
 - [AI 화보·광고 영상 제작 의뢰 전, 브랜드 담당자가 가장 많이 묻는 4가지](https://graydlab.ai.kr/guides/ai-editorial-video-consultation-faq)
 - [AI 광고 영상 제작, 실사 촬영과 무엇이 다를까? 비용 구조·기간 비교](https://graydlab.ai.kr/guides/ai-ad-video-vs-live-shooting)
-- [AI 영상 제작 업체 선택 기준 7가지](https://graydlab.ai.kr/guides/ai-video-production-company-criteria)
+- [AI 영상 제작 업체를 선택할 때 확인해야 할 7가지](https://graydlab.ai.kr/guides/ai-video-production-company-criteria)
 - [AI 광고 영상 제작, 직접 만들까 업체에 맡길까](https://graydlab.ai.kr/guides/ai-ad-video-diy-vs-studio)
 - [팝업스토어 사이니지 vs 행사 오프닝 영상, 같은 재킷인데 왜 두 편이 필요할까?](https://graydlab.ai.kr/guides/popup-signage-vs-event-opening)
-- [룩북 촬영 vs AI 화보, 패션 브랜드는 무엇을 선택해야 할까?](https://graydlab.ai.kr/guides/lookbook-vs-ai-fashion-editorial)
+- [룩북 촬영과 AI 패션 화보, 어떤 방식이 적합할까?](https://graydlab.ai.kr/guides/lookbook-vs-ai-fashion-editorial)
 - [AI 패션 영상은 어떻게 만들어질까? 디렉터가 답한 제작 과정 4단계](https://graydlab.ai.kr/guides/ai-fashion-video-process)
-- [AI 영상 제작 비용, 패션 영상 견적을 결정하는 3가지](https://graydlab.ai.kr/guides/ai-fashion-video-cost)
+- [AI 영상 견적은 어떤 기준으로 결정될까?](https://graydlab.ai.kr/guides/ai-fashion-video-cost)
 
 ## 제작 가이드 추가
 
-- [AI 패션 영상 제작 업체, 어떻게 골라야 할까? 브랜드 담당자가 꼭 확인할 5가지 기준](https://graydlab.ai.kr/guides/ai-fashion-video-production-company-checklist): AI 패션 영상 제작 업체를 고를 때 확인할 5가지 — 포트폴리오 일관성, 기획력, 제품 재현, 진행 방식, 사용 범위와 AI 표기. 브랜드 담당자용 체크리스트로 정리했습니다.
+- [패션 브랜드가 AI 영상 제작 업체를 선택하는 5가지 기준](https://graydlab.ai.kr/guides/ai-fashion-video-production-company-checklist): AI 패션 영상 제작 업체를 고를 때 확인할 5가지 — 브랜드 이해도, 의상 표현, 영상 완성도, 활용 매체, 제작 범위와 납기·권리 관계. 브랜드 담당자용 체크리스트로 정리했습니다.
 - [브랜드 홍보영상·제품 광고 영상, AI로 만들어도 될까? 잘 맞는 경우와 준비할 것](https://graydlab.ai.kr/guides/ai-brand-promotional-video-product-ad): AI 홍보영상과 AI 제품 광고 영상이 잘 맞는 경우와 아직 어려운 경우, 사용처별 비율·길이, 의뢰 전 준비할 것과 제작 과정을 정리했습니다.
 - [AI 브랜드 필름·광고 영상 발주 전 꼭 체크할 5가지 — 견적 변수·납품 규격·수정 범위·저작권 정리](https://graydlab.ai.kr/guides/ai-brand-film-ad-video-order-checklist): AI 브랜드 필름 제작, AI 광고 영상 제작 업체를 알아보기 전에 정리할 5가지 — 목적·사용처, 견적 변수, 납품 규격, 제작 기간, 수정·사용 범위.

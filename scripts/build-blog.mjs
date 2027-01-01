@@ -134,7 +134,21 @@ function rssBody(html, url) {
     .trim();
 }
 
+const workCases = JSON.parse(await readFile(new URL("work-cases-rss.json", import.meta.url), "utf8"));
 function rssFeed(posts, articles, guidePath) {
+  const workItems = workCases.map(item => {
+    const url = origin + item.path;
+    const published = new Date(item.published + "T00:00:00+09:00").toUTCString();
+    return [
+      "    <item>",
+      "      <title>" + escape(item.title) + "</title>",
+      "      <link>" + escape(url) + "</link>",
+      "      <guid>" + escape(url) + "</guid>",
+      "      <pubDate>" + published + "</pubDate>",
+      "      <description>" + escape(item.description) + "</description>",
+      "    </item>"
+    ].join("\n");
+  });
   const items = posts.slice(0, 20).map(post => {
     const url = origin + publicPath(post.path);
     const published = new Date(post.published + "T00:00:00+09:00").toUTCString();
@@ -153,10 +167,11 @@ function rssFeed(posts, articles, guidePath) {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0">',
     "  <channel>",
-    "    <title>그레이디랩 (GRaY D. Lab) 제작 가이드</title>",
+    "    <title>그레이디랩 (GRaY D. Lab) 제작 가이드·사례</title>",
     "    <link>" + escape(origin + publicPath(guidePath)) + "</link>",
-    "    <description>패션 브랜드와 대행사 실무자를 위한 AI 영상 제작 가이드</description>",
+    "    <description>패션 브랜드와 대행사 실무자를 위한 AI 영상 제작 가이드와 공개 제작 사례</description>",
     "    <language>ko</language>",
+    ...workItems,
     ...items,
     "  </channel>",
     "</rss>",

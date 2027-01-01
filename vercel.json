@@ -127,6 +127,61 @@
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/work/still-lot-noon-ss27.html",
+      "destination": "/work/still-lot-noon-ss27",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/seoul-stamp-2026.html",
+      "destination": "/work/seoul-stamp-2026",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/kris-w-2027-ss-runway.html",
+      "destination": "/work/kris-w-2027-ss-runway",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/baba-fashion-2026-winter.html",
+      "destination": "/work/baba-fashion-2026-winter",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/babathecom-winter-coat.html",
+      "destination": "/work/babathecom-winter-coat",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/coex-pop-art-led.html",
+      "destination": "/work/coex-pop-art-led",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/coex-fashion-mood-led.html",
+      "destination": "/work/coex-fashion-mood-led",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/xcliam-2026-fw.html",
+      "destination": "/work/xcliam-2026-fw",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/kris-w-2026-ss-lookbook.html",
+      "destination": "/work/kris-w-2026-ss-lookbook",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/shinsegae-luxury-watch.html",
+      "destination": "/work/shinsegae-luxury-watch",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/maison-de-ines-ooh.html",
+      "destination": "/work/maison-de-ines-ooh",
+      "statusCode": 301
     }
   ],
   "rewrites": [
@@ -225,6 +280,50 @@
     {
       "source": "/guides/ai-brand-film-ad-video-order-checklist",
       "destination": "/2026-12-14-ai-brand-film-ad-video-order-checklist.html"
+    },
+    {
+      "source": "/work/still-lot-noon-ss27",
+      "destination": "/work/still-lot-noon-ss27.html"
+    },
+    {
+      "source": "/work/seoul-stamp-2026",
+      "destination": "/work/seoul-stamp-2026.html"
+    },
+    {
+      "source": "/work/kris-w-2027-ss-runway",
+      "destination": "/work/kris-w-2027-ss-runway.html"
+    },
+    {
+      "source": "/work/baba-fashion-2026-winter",
+      "destination": "/work/baba-fashion-2026-winter.html"
+    },
+    {
+      "source": "/work/babathecom-winter-coat",
+      "destination": "/work/babathecom-winter-coat.html"
+    },
+    {
+      "source": "/work/coex-pop-art-led",
+      "destination": "/work/coex-pop-art-led.html"
+    },
+    {
+      "source": "/work/coex-fashion-mood-led",
+      "destination": "/work/coex-fashion-mood-led.html"
+    },
+    {
+      "source": "/work/xcliam-2026-fw",
+      "destination": "/work/xcliam-2026-fw.html"
+    },
+    {
+      "source": "/work/kris-w-2026-ss-lookbook",
+      "destination": "/work/kris-w-2026-ss-lookbook.html"
+    },
+    {
+      "source": "/work/shinsegae-luxury-watch",
+      "destination": "/work/shinsegae-luxury-watch.html"
+    },
+    {
+      "source": "/work/maison-de-ines-ooh",
+      "destination": "/work/maison-de-ines-ooh.html"
     }
   ]
 }

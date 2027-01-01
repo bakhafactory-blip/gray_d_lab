@@ -2,7 +2,7 @@
   const footer=document.querySelector('footer.site-footer');
   if(!footer)return;
   const copyright=footer.querySelector('#copyrightText');
-  if(copyright)copyright.textContent='© 2025–'+Math.max(2026,new Date().getFullYear())+' GRaY D. Lab. All rights reserved.';
+  if(copyright)copyright.textContent='© 2025–'+Math.max(2027,new Date().getFullYear())+' GRaY D. Lab. All rights reserved.';
   const video=footer.querySelector('video.footer-logo');
   if(!video)return;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');

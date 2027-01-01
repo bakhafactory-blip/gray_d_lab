@@ -1,0 +1,21 @@
+/* Work case detail links & responsive native YouTube frame. */
+#portfolio .work-detail-link{display:block;min-height:44px;padding:12px 4px 10px;font-size:13px;font-weight:600;text-align:right;text-decoration:underline;text-underline-offset:4px;color:var(--ink,#22242a)}
+#portfolio .work-detail-link:hover,#portfolio .work-detail-link:focus-visible{color:#005e81}
+.work-case-page .work-case-main{width:100%;max-width:1120px;overflow-wrap:anywhere}
+.work-case-page .work-case-hero{padding-bottom:20px}
+.work-case-page .work-case-hero h1{font-size:clamp(32px,4.7vw,56px);line-height:1.2;margin:16px 0 18px}
+.work-case-status{display:inline-block;margin:0 0 10px;padding:3px 10px;border:1px solid #939b9e;font-size:13px;color:#343b41;font-weight:600}
+.work-case-page .work-case-player{margin:0 0 28px;width:100%}
+.work-case-video{position:relative;width:100%;aspect-ratio:16 / 9;overflow:hidden;background:#101114}
+.work-case-video img,.work-case-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.work-case-video img{object-fit:contain}.work-case-video iframe{background:transparent}
+.work-case-player figcaption{margin-top:8px;font-size:14px;text-align:right}
+.work-case-specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;gap:0 24px;border-top:1px solid #c5c8c6}
+.work-case-specs div{min-width:0;padding:18px 0;border-bottom:1px solid #d6d6d1}
+.work-case-specs dt{font-size:12px;font-weight:600;color:#575e63;margin-bottom:6px}
+.work-case-specs dd{margin:0;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+.work-case-story{max-width:850px}.work-case-related ul,.work-case-index ul{list-style:none;padding:0;margin:0}
+.work-case-related li,.work-case-index li{margin:0;border-bottom:1px solid #d6d6d1;padding:10px 0}
+.work-case-related a,.work-case-index a{display:inline-block;max-width:100%;text-decoration:underline;text-underline-offset:4px}
+.work-case-index ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+@media(max-width:640px){.work-case-page .work-case-main{padding-left:20px;padding-right:20px}.work-case-page .work-case-hero h1{letter-spacing:-.035em}.work-case-page .work-case-player{margin-bottom:14px}.work-case-specs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}.work-case-specs dd{font-size:14px}.work-case-index ul{grid-template-columns:1fr}#portfolio .work-detail-link{font-size:13px}}
